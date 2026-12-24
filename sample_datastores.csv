@@ -1,0 +1,4 @@
+datastore,total_gib,used_gib
+lab-datastore-01,1000,420
+lab-datastore-02,2048,1740.8
+lab-datastore-03,500,400
